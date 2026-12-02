@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d12">
+  <title>DROPZONE — Neon Outlands</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Dropzone home">
+        <span class="brand-mark">D<span>Z</span></span>
+        <span class="brand-name">DROP<span>ZONE</span></span>
+      </a>
+      <div class="season"><i></i> SEASON 01 <b>·</b> NEON OUTLANDS</div>
+      <div class="top-actions">
+        <span class="online"><i></i> ARENA READY</span>
+        <button class="icon-btn" aria-label="Settings" id="settingsBtn">⚙</button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> FREE-FOR-ALL · UP TO 8 PLAYERS</div>
+        <h1>OWN THE<br><span>OUTLANDS</span><em>✳</em></h1>
+        <p class="intro">Drop in. Gear up. Make your move.<br>A fast little arena with nowhere to hide.</p>
+        <div class="hero-buttons">
+          <button class="primary-btn" id="playBtn"><span>▶</span> PLAY NOW <b>↗</b></button>
+          <button class="secondary-btn" id="howBtn">HOW TO PLAY <span>＋</span></button>
+        </div>
+        <div class="hero-meta">
+          <span><b>01</b> MAP AVAILABLE</span>
+          <span><b>04</b> WEAPON CLASSES</span>
+          <span><b>∞</b> WAYS TO WIN</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Illustrated neon arena">
+        <div class="art-grid"></div>
+        <div class="sun"></div>
+        <div class="mountain back"></div>
+        <div class="mountain front"></div>
+        <div class="art-glow"></div>
+        <div class="art-label"><span>MAP 001</span><b>THE OVERGROWN</b></div>
+        <div class="art-crosshair">＋</div>
+        <div class="art-tag">01 / 04</div>
+        <div class="art-plant plant-a">♣</div>
+        <div class="art-plant plant-b">♣</div>
+        <div class="art-plant plant-c">♣</div>
+        <div class="art-player"><i></i><b></b><span></span></div>
+        <div class="art-stat">
+          <span>THREAT LEVEL</span>
+          <b><i></i><i></i><i></i><i></i><i></i><i class="dim"></i><i class="dim"></i></b>
+        </div>
+      </div>
+      <div class="edge-note">AIM TRUE <span>✳</span> MOVE FAST <span>✳</span> STAY SHARP <span>✳</span></div>
+    </section>
+
+    <section class="arena-section" id="modes">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> PICK YOUR DROP</div>
+          <h2>CHOOSE YOUR <span>MODE</span></h2>
+        </div>
+        <span class="section-count">01 — 03</span>
+      </div>
+
+      <div class="mode-grid">
+        <button class="mode-card selected" data-mode="solo">
+          <span class="card-index">01 / QUICK PLAY</span><span class="mode-icon">⌖</span>
+          <b>FREE FOR ALL</b><small>EVERY PLAYER FOR THEMSELVES</small><span class="card-arrow">↗</span>
+        </button>
+        <button class="mode-card" data-mode="party">
+          <span class="card-index">02 / PLAY TOGETHER</span><span class="mode-icon">◉</span>
+          <b>PARTY UP</b><small>INVITE FRIENDS · SAME DEVICE</small><span class="card-arrow">↗</span>
+        </button>
+        <button class="mode-card" data-mode="custom">
+          <span class="card-index">03 / MAKE IT YOURS</span><span class="mode-icon">⚑</span>
+          <b>CUSTOM MATCH</b><small>SET THE RULES · START THE SCRAP</small><span class="card-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="loadout-section">
+      <div class="loadout-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> FIND YOUR RHYTHM</div>
+        <h2>FOUR WAYS<br>TO <span>FIGHT.</span></h2>
+        <p>One loadout. Four very different conversations.</p>
+        <button class="text-btn" id="weaponsBtn">MEET THE ARSENAL <span>↗</span></button>
+      </div>
+      <div class="weapon-list">
+        <div class="weapon-row active" data-weapon="pulse"><span class="weapon-num">01</span><div class="weapon-drawing pulse-gun"><i></i></div><div class="weapon-info"><b>PULSE RIFLE</b><small>STEADY · ALL-ROUNDER</small></div><span class="weapon-stat">AUTO</span><span class="row-arrow">↗</span></div>
+        <div class="weapon-row" data-weapon="scatter"><span class="weapon-num">02</span><div class="weapon-drawing scatter-gun"><i></i></div><div class="weapon-info"><b>SCATTERGUN</b><small>LOUD · UP CLOSE</small></div><span class="weapon-stat">BURST</span><span class="row-arrow">↗</span></div>
+        <div class="weapon-row" data-weapon="longshot"><span class="weapon-num">03</span><div class="weapon-drawing long-gun"><i></i></div><div class="weapon-info"><b>LONGSHOT</b><small>PRECISE · PATIENT</small></div><span class="weapon-stat">SEMI</span><span class="row-arrow">↗</span></div>
+        <div class="weapon-row" data-weapon="arc"><span class="weapon-num">04</span><div class="weapon-drawing arc-gun"><i></i></div><div class="weapon-info"><b>ARC CASTER</b><small>TRICKY · CHAINING</small></div><span class="weapon-stat">CHARGE</span><span class="row-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <span class="brand-name">DROP<span>ZONE</span></span>
+      <span>A TINY GAME ABOUT BIG MOVES.</span>
+      <span>BUILT TO DROP IN. BUILT BY YOU.</span>
+    </footer>
+  </main>
+
+  <div class="modal hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel game-panel">
+      <button class="close-btn" data-close aria-label="Close">×</button>
+      <div class="eyebrow"><span class="eyebrow-line"></span> NEON OUTLANDS · LOCAL BUILD</div>
+      <h2 id="modalTitle">LOCK IN.<br><span>DROP IN.</span></h2>
+      <p class="modal-note" id="modeNote">Move with WASD, aim with your mouse, click to fire. Grab the glowing drops.</p>
+      <div class="setup-row">
+        <label>CALLSIGN<input id="callSign" maxlength="12" value="ROOKIE" autocomplete="off"></label>
+        <label>WEAPON<select id="weaponSelect"><option value="pulse">Pulse Rifle</option><option value="scatter">Scattergun</option><option value="longshot">Longshot</option><option value="arc">Arc Caster</option></select></label>
+      </div>
+      <div class="custom-options hidden" id="customOptions">
+        <label>BOT OPPONENTS <span id="botValue">4</span><input id="botCount" type="range" min="1" max="7" value="4"></label>
+        <label>ROUND LENGTH<select id="roundLength"><option value="90">90 seconds</option><option value="120">2 minutes</option><option value="180">3 minutes</option></select></label>
+      </div>
+      <div class="party-options hidden" id="partyOptions">
+        <div class="party-code"><span>LOCAL PARTY CODE</span><b id="partyCode">— — — —</b><button id="copyCode">COPY</button></div>
+        <p>Share a screen and take turns, or use this lobby as a starting point for online play.</p>
+      </div>
+      <button class="primary-btn start-btn" id="startGame">ENTER THE ARENA <b>↗</b></button>
+      <p class="server-note">THIS VERSION RUNS IN YOUR BROWSER. ONLINE MATCHES NEED A GAME SERVER.</p>
+    </div>
+  </div>
+
+  <div class="game-screen hidden" id="gameScreen">
+    <canvas id="gameCanvas"></canvas>
+    <div class="crosshair" id="crosshair"><i></i><b></b><em></em><strong></strong></div>
+    <div class="hud-top">
+      <div class="hud-logo">DZ<span> / ARENA</span></div>
+      <div class="hud-round">THE OVERGROWN <b>·</b> <span id="hudMode">FREE FOR ALL</span></div>
+      <div class="hud-clock" id="gameClock">01:30</div>
+    </div>
+    <div class="hud-score" id="scoreBoard"></div>
+    <div class="hud-bottom">
+      <div class="hud-health"><span>VITALS</span><b><i id="healthBar"></i></b><strong id="healthText">100</strong></div>
+      <div class="hud-weapon"><span>ACTIVE LOADOUT</span><b id="hudWeapon">PULSE RIFLE</b><small>1 · 2 · 3 · 4 TO SWITCH</small></div>
+      <div class="hud-help">W A S D <span>MOVE</span><br>SHIFT <span>DASH</span><br>MOUSE <span>AIM · FIRE</span><br>SPACE <span>SLIDE</span></div>
+    </div>
+    <div class="game-toast" id="gameToast">CLICK TO LOCK MOUSE · ESC TO UNLOCK</div>
+    <button class="leave-game" id="leaveGame">✕ QUIT MATCH</button>
+    <div class="game-over hidden" id="gameOver">
+      <div class="eyebrow">MATCH COMPLETE</div>
+      <h2 id="resultTitle">YOU WIN</h2>
+      <p id="resultText"></p>
+      <button class="primary-btn" id="rematchBtn">RUN IT BACK <b>↗</b></button>
+      <button class="secondary-btn" id="backLobby">BACK TO LOBBY <span>↗</span></button>
+    </div>
+  </div>
+
+  <div class="toast" id="siteToast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
